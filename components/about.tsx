@@ -1,7 +1,7 @@
 import { SectionEyebrow } from "@/components/section-eyebrow";
 import { Reveal } from "@/components/reveal";
 import { Card } from "@/components/ui/card";
-import { aboutPillars, education, coursework, profile } from "@/data/resume";
+import { aboutPillars, education, profile } from "@/data/resume";
 import { GraduationCap } from "lucide-react";
 
 export function About() {
@@ -51,10 +51,7 @@ export function About() {
 
             <div className="grid gap-6 sm:grid-cols-2">
               {education.map((edu) => (
-                <div
-                  key={edu.school}
-                  className="border-l border-line pl-5"
-                >
+                <div key={edu.school} className="border-l border-line pl-5">
                   <p className="font-mono text-xs text-ink-dim">{edu.period}</p>
                   <p className="mt-2 font-display text-base font-medium text-ink">
                     {edu.school}
@@ -62,17 +59,6 @@ export function About() {
                   <p className="mt-1 text-sm text-ink-muted">{edu.detail}</p>
                   <p className="mt-1 text-sm text-ink-dim">{edu.location}</p>
                 </div>
-              ))}
-            </div>
-
-            <div className="mt-8 flex flex-wrap gap-2 border-t border-line-soft pt-6">
-              {coursework.map((course) => (
-                <span
-                  key={course}
-                  className="rounded-full border border-line bg-white/[0.02] px-3 py-1.5 font-mono text-xs text-ink-muted"
-                >
-                  {course}
-                </span>
               ))}
             </div>
           </Card>

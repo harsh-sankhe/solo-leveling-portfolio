@@ -45,10 +45,6 @@ export const education = [
   },
 ];
 
-export const coursework = [
-  
-];
-
 export const aboutPillars = [
   {
     title: "AI & Machine Learning",
@@ -72,7 +68,7 @@ export const skillCategories: SkillCategory[] = [
   {
     label: "Languages",
     path: "~/skills/languages",
-    items: ["Python", "C++", "JavaScript",],
+    items: ["Python", "C++", "JavaScript", "TypeScript"],
   },
   {
     label: "Frontend",
@@ -116,10 +112,8 @@ export const projects: Project[] = [
     period: "Jul 2025 — Oct 2025",
     stack: ["Python", "PyTorch", "NumPy", "Matplotlib"],
     points: [
-      "Combined Automatic Speech Recognition (ASR) and Neural Machine Translation (NMT) into a single end-to-end pipeline.",
-      "Implemented ASR with a hybrid CNN + BiLSTM + CTC architecture alongside a Transformer encoder-decoder for robust multi-accent recognition.",
-      "Trained a Transformer-based NMT model on the Hindi subset of the Bhashaanuvaad dataset for Hindi-to-English translation.",
-      "Generated Mel-Spectrogram audio features and evaluated the system using BLEU score and Word Error Rate (WER).",
+      "Built a hybrid CNN + BiLSTM + CTC speech recognizer alongside a Transformer encoder-decoder for robust multi-accent ASR.",
+      "Trained a Transformer NMT model on the Bhashaanuvaad dataset for Hindi-to-English translation, evaluated with BLEU and WER.",
     ],
     href: "https://github.com/harsh-sankhe/Voice2English",
   },
@@ -130,10 +124,8 @@ export const projects: Project[] = [
     period: "Dec 2025 — Jan 2026",
     stack: ["Python", "FastAPI", "Scikit-learn", "React", "WebSockets"],
     points: [
-      "Built a real-time intrusion detection system trained on the CIC-IDS-2017 dataset.",
-      "Developed ML pipelines for binary (benign vs. malicious) and multi-class attack classification with feature engineering.",
-      "Implemented WebSocket-based real-time communication for live threat monitoring and dynamic alerts.",
-      "Designed a scalable FastAPI backend and an interactive React dashboard with Recharts for live threat analytics.",
+      "Trained binary and multi-class attack classifiers on the CIC-IDS-2017 dataset with custom feature engineering.",
+      "Streamed live threat alerts over WebSockets to a real-time React + Recharts dashboard, backed by a FastAPI service.",
     ],
     href: "https://github.com/ajatshatru01/AI-INTRUSION-DETECTION-DASHBOARD",
   },
@@ -144,10 +136,8 @@ export const projects: Project[] = [
     period: "May 2026 — Jun 2026",
     stack: ["React", "TypeScript", "Express.js", "Gemini API"],
     points: [
-      "Built a full-stack AI resume analysis platform that evaluates resumes against ATS standards with role-specific feedback.",
-      "Implemented a PDF parsing and AI-analysis pipeline using the Gemini API to generate ATS scores, strengths, and weaknesses.",
-      "Built a responsive React + TypeScript frontend with persistent resume preview, history tracking, and feedback dashboards.",
-      "Designed and deployed an Express.js backend for secure uploads and RESTful AI-powered evaluation endpoints.",
+      "Built a PDF-parsing and Gemini API analysis pipeline that generates ATS scores with specific strengths and weaknesses.",
+      "Shipped a React + TypeScript frontend with persistent resume previews and history tracking, backed by a secure Express.js upload API.",
     ],
     href: "https://github.com/harsh-sankhe/ai-resume-analyzer",
   },
