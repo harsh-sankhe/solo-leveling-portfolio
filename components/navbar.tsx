@@ -29,7 +29,7 @@ export function Navbar() {
     <header
       className={cn(
         "fixed inset-x-0 top-0 z-50 transition-all duration-500 ease-cinematic",
-        scrolled ? "py-3" : "py-5"
+        scrolled ? "py-3" : "py-5",
       )}
     >
       <div className="shell">
@@ -38,7 +38,7 @@ export function Navbar() {
             "flex items-center justify-between rounded-2xl border px-4 py-3 transition-all duration-500 ease-cinematic sm:px-5",
             scrolled
               ? "border-line bg-navy/60 shadow-panel backdrop-blur-xl"
-              : "border-transparent bg-transparent"
+              : "border-transparent bg-transparent",
           )}
         >
           <a
@@ -61,11 +61,23 @@ export function Navbar() {
           </nav>
 
           <div className="hidden items-center gap-3 md:flex">
-            <Button size="sm" variant="secondary" onClick={() => window.open(profile.github, "_blank")}>
+            <Button
+              size="sm"
+              variant="secondary"
+              onClick={() => window.open(profile.github, "_blank")}
+            >
               GitHub
               <ArrowUpRight className="h-3.5 w-3.5" />
             </Button>
-            <Button size="sm" variant="primary" onClick={() => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })}>
+            <Button
+              size="sm"
+              variant="primary"
+              onClick={() =>
+                document
+                  .getElementById("contact")
+                  ?.scrollIntoView({ behavior: "smooth" })
+              }
+            >
               Contact
             </Button>
           </div>
@@ -89,8 +101,9 @@ export function Navbar() {
             exit={{ opacity: 0, y: -12 }}
             transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
             className="shell mt-2 md:hidden"
+            style={{ willChange: "transform, opacity" }}
           >
-            <div className="glass-panel flex flex-col gap-1 p-3">
+            <div className="flex flex-col gap-1 rounded-2xl border border-line bg-navy-deep p-3 shadow-panel">
               {navLinks.map((link) => (
                 <a
                   key={link.href}
@@ -116,7 +129,9 @@ export function Navbar() {
                   className="flex-1"
                   onClick={() => {
                     setOpen(false);
-                    document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
+                    document
+                      .getElementById("contact")
+                      ?.scrollIntoView({ behavior: "smooth" });
                   }}
                 >
                   Contact

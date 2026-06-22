@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowDown, ArrowUpRight, Github, Linkedin } from "lucide-react";
+import { ArrowUpRight, Github, Linkedin } from "lucide-react";
 import { profile } from "@/data/resume";
 import { Button } from "@/components/ui/button";
 import { ParticleField } from "@/components/particle-field";
@@ -107,23 +107,6 @@ export function Hero() {
           >
             <Linkedin className="h-[18px] w-[18px]" />
           </Button>
-        </motion.div>
-      </motion.div>
-
-      <motion.div
-        className="absolute bottom-10 left-1/2 z-10 hidden -translate-x-1/2 flex-col items-center gap-2 sm:flex"
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ duration: 1, delay: 1.2 }}
-      >
-        <span className="font-mono text-[0.7rem] tracking-[0.25em] text-ink-dim">
-          SCROLL
-        </span>
-        <motion.div
-          animate={{ y: [0, 6, 0] }}
-          transition={{ duration: 1.8, repeat: Infinity, ease: "easeInOut" }}
-        >
-          <ArrowDown className="h-4 w-4 text-ink-dim" />
         </motion.div>
       </motion.div>
     </section>
